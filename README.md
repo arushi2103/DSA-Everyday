@@ -61,6 +61,7 @@
 | [2654-count-the-number-of-vowel-strings-in-range](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/2654-count-the-number-of-vowel-strings-in-range) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [0875-koko-eating-bananas](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0875-koko-eating-bananas) |
+| [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -152,6 +153,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0056-merge-intervals](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0056-merge-intervals) |
 | [0948-sort-an-array](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0948-sort-an-array) |
+| [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
 ## Greedy
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0450-delete-node-in-a-bst) |
 | [0875-koko-eating-bananas](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0875-koko-eating-bananas) |
+| [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
 ## Recursion
 |  |
 | ------- |
@@ -219,4 +222,8 @@
 |  |
 | ------- |
 | [0948-sort-an-array](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0948-sort-an-array) |
+## Ordered Set
+|  |
+| ------- |
+| [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
 <!---LeetCode Topics End-->
