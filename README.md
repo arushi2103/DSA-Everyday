@@ -62,6 +62,7 @@
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [0875-koko-eating-bananas](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0875-koko-eating-bananas) |
 | [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
+| [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -226,4 +227,8 @@
 |  |
 | ------- |
 | [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
+## Simulation
+|  |
+| ------- |
+| [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
 <!---LeetCode Topics End-->
