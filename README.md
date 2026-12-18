@@ -60,6 +60,7 @@
 | [0139-word-break](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0139-word-break) |
 | [2654-count-the-number-of-vowel-strings-in-range](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/2654-count-the-number-of-vowel-strings-in-range) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
+| [0875-koko-eating-bananas](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -195,6 +196,7 @@
 |  |
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0450-delete-node-in-a-bst) |
+| [0875-koko-eating-bananas](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0875-koko-eating-bananas) |
 ## Recursion
 |  |
 | ------- |
