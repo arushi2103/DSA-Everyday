@@ -63,6 +63,7 @@
 | [0875-koko-eating-bananas](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0875-koko-eating-bananas) |
 | [1818-minimum-absolute-sum-difference](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1818-minimum-absolute-sum-difference) |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
+| [0042-trapping-rain-water](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0042-trapping-rain-water) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -90,6 +91,7 @@
 | [3114-beautiful-towers-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3114-beautiful-towers-i) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0234-palindrome-linked-list) |
+| [0042-trapping-rain-water](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0042-trapping-rain-water) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -118,6 +120,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0234-palindrome-linked-list) |
 | [3793-longest-palindrome-after-substring-concatenation-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3793-longest-palindrome-after-substring-concatenation-i) |
+| [0042-trapping-rain-water](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0042-trapping-rain-water) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -129,6 +132,7 @@
 | [0139-word-break](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0139-word-break) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [3793-longest-palindrome-after-substring-concatenation-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3793-longest-palindrome-after-substring-concatenation-i) |
+| [0042-trapping-rain-water](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0042-trapping-rain-water) |
 ## Math
 |  |
 | ------- |
@@ -174,6 +178,7 @@
 |  |
 | ------- |
 | [3114-beautiful-towers-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3114-beautiful-towers-i) |
+| [0042-trapping-rain-water](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0042-trapping-rain-water) |
 ## Linked List
 |  |
 | ------- |
