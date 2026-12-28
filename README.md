@@ -77,6 +77,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0450-delete-node-in-a-bst) |
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0450-delete-node-in-a-bst) |
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
 ## Stack
 |  |
 | ------- |
@@ -104,6 +106,7 @@
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
 ## Counting
 |  |
 | ------- |
@@ -243,4 +246,5 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
