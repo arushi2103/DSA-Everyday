@@ -76,12 +76,14 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0450-delete-node-in-a-bst) |
+| [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0450-delete-node-in-a-bst) |
+| [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 ## Stack
 |  |
 | ------- |
@@ -101,6 +103,7 @@
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
+| [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 ## Counting
 |  |
 | ------- |
@@ -236,4 +239,8 @@
 |  |
 | ------- |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
