@@ -79,6 +79,7 @@
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/arushi2103/DSA-Everyday/tree/master/0102-binary-tree-level-order-traversal) |
+| [0110-balanced-binary-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0110-balanced-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/arushi2103/DSA-Everyday/tree/master/0617-merge-two-binary-trees) |
 ## Binary Tree
 |  |
@@ -89,6 +90,7 @@
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/arushi2103/DSA-Everyday/tree/master/0102-binary-tree-level-order-traversal) |
+| [0110-balanced-binary-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0110-balanced-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/arushi2103/DSA-Everyday/tree/master/0617-merge-two-binary-trees) |
 ## Stack
 |  |
@@ -111,6 +113,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0100-same-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0101-symmetric-tree) |
+| [0110-balanced-binary-tree](https://github.com/arushi2103/DSA-Everyday/tree/master/0110-balanced-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/arushi2103/DSA-Everyday/tree/master/0617-merge-two-binary-trees) |
 ## Counting
 |  |
