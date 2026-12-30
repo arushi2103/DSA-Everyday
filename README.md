@@ -147,6 +147,7 @@
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [3793-longest-palindrome-after-substring-concatenation-i](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/3793-longest-palindrome-after-substring-concatenation-i) |
 | [0042-trapping-rain-water](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0042-trapping-rain-water) |
+| [0509-fibonacci-number](https://github.com/arushi2103/DSA-Everyday/tree/master/0509-fibonacci-number) |
 ## Math
 |  |
 | ------- |
@@ -155,11 +156,13 @@
 | [0009-palindrome-number](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0009-palindrome-number) |
 | [1636-number-of-substrings-with-only-1s](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/1636-number-of-substrings-with-only-1s) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0509-fibonacci-number](https://github.com/arushi2103/DSA-Everyday/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0139-word-break) |
+| [0509-fibonacci-number](https://github.com/arushi2103/DSA-Everyday/tree/master/0509-fibonacci-number) |
 ## Trie
 |  |
 | ------- |
@@ -226,6 +229,7 @@
 | [0206-reverse-linked-list](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0021-merge-two-sorted-lists](https://github.com/arushi2103/30-days-Coding-Challenge/tree/master/0021-merge-two-sorted-lists) |
+| [0509-fibonacci-number](https://github.com/arushi2103/DSA-Everyday/tree/master/0509-fibonacci-number) |
 ## Merge Sort
 |  |
 | ------- |
